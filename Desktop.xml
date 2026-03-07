@@ -29,7 +29,7 @@
           <Modifier>Windows</Modifier>
         </Modifiers>
         <KeyStroke>
-          <Key>50</Key>  <!-- Left Arrow HID keycode -->
+          <Key>25</Key>  <!-- Left Arrow VK code (0x25) -->
         </KeyStroke>
       </Output>
     </Axis>
@@ -50,7 +50,7 @@
           <Modifier>Windows</Modifier>
         </Modifiers>
         <KeyStroke>
-          <Key>4F</Key>  <!-- Right Arrow HID keycode -->
+          <Key>27</Key>  <!-- Right Arrow VK code (0x27) -->
         </KeyStroke>
       </Output>
     </Axis>
@@ -71,7 +71,7 @@
           <Modifier>Windows</Modifier>
         </Modifiers>
         <KeyStroke>
-          <Key>52</Key>  <!-- Up Arrow HID keycode -->
+          <Key>26</Key>  <!-- Up Arrow VK code (0x26) -->
         </KeyStroke>
       </Output>
     </Axis>
@@ -92,7 +92,7 @@
           <Modifier>Windows</Modifier>
         </Modifiers>
         <KeyStroke>
-          <Key>51</Key>  <!-- Down Arrow HID keycode -->
+          <Key>28</Key>  <!-- Down Arrow VK code (0x28) -->
         </KeyStroke>
       </Output>
     </Axis>
@@ -116,7 +116,7 @@
           <Modifier>Shift</Modifier>
         </Modifiers>
         <KeyStroke>
-          <Key>50</Key>  <!-- Win+Shift+Left = move to left monitor -->
+          <Key>25</Key>  <!-- Win+Shift+Left VK code (0x25) -->
         </KeyStroke>
       </Output>
     </Axis>
@@ -137,7 +137,7 @@
           <Modifier>Shift</Modifier>
         </Modifiers>
         <KeyStroke>
-          <Key>4F</Key>  <!-- Win+Shift+Right = move to right monitor -->
+          <Key>27</Key>  <!-- Win+Shift+Right VK code (0x27) -->
         </KeyStroke>
       </Output>
     </Axis>
