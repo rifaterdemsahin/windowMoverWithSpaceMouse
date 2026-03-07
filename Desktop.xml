@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AppCfg Default="false" xmlns="" CfgFormatVersion="1.2" ThisFileVersion="1.8">
+  <AppInfo>
+    <n>STR_DESKTOP</n>
+    <ExecutableName>*.*</ExecutableName>
+    <Transport>KMJ</Transport>
+  </AppInfo>
+
+  <!-- Hard grab = stays active regardless of which app is in focus -->
+  <CfgProperties>
+    <Grab>Hard</Grab>
+  </CfgProperties>
+
+  <Axes>
+
+    <!-- PUSH LEFT → Win+Left (move window to left zone) -->
+    <Axis>
+      <Enabled>true</Enabled>
+      <Input>
+        <ActionID>HIDMultiAxis_X</ActionID>
+        <Min>-512</Min>
+        <Max>-80</Max>
+        <Deadband>60</Deadband>
+      </Input>
+      <Output>
+        <ActionID>KB_Keystroke</ActionID>
+        <RepeatStyle>PressAndHold</RepeatStyle>
+        <Modifiers>
+          <Modifier>Windows</Modifier>
+        </Modifiers>
+        <KeyStroke>
+          <Key>50</Key>  <!-- Left Arrow HID keycode -->
+        </KeyStroke>
+      </Output>
+    </Axis>
+
+    <!-- PUSH RIGHT → Win+Right (move window to right zone) -->
+    <Axis>
+      <Enabled>true</Enabled>
+      <Input>
+        <ActionID>HIDMultiAxis_X</ActionID>
+        <Min>80</Min>
+        <Max>511</Max>
+        <Deadband>60</Deadband>
+      </Input>
+      <Output>
+        <ActionID>KB_Keystroke</ActionID>
+        <RepeatStyle>PressAndHold</RepeatStyle>
+        <Modifiers>
+          <Modifier>Windows</Modifier>
+        </Modifiers>
+        <KeyStroke>
+          <Key>4F</Key>  <!-- Right Arrow HID keycode -->
+        </KeyStroke>
+      </Output>
+    </Axis>
+
+    <!-- PUSH FORWARD → Win+Up (move window to zone above) -->
+    <Axis>
+      <Enabled>true</Enabled>
+      <Input>
+        <ActionID>HIDMultiAxis_Y</ActionID>
+        <Min>-512</Min>
+        <Max>-80</Max>
+        <Deadband>60</Deadband>
+      </Input>
+      <Output>
+        <ActionID>KB_Keystroke</ActionID>
+        <RepeatStyle>PressAndHold</RepeatStyle>
+        <Modifiers>
+          <Modifier>Windows</Modifier>
+        </Modifiers>
+        <KeyStroke>
+          <Key>52</Key>  <!-- Up Arrow HID keycode -->
+        </KeyStroke>
+      </Output>
+    </Axis>
+
+    <!-- PUSH BACK → Win+Down (move window to zone below) -->
+    <Axis>
+      <Enabled>true</Enabled>
+      <Input>
+        <ActionID>HIDMultiAxis_Y</ActionID>
+        <Min>80</Min>
+        <Max>511</Max>
+        <Deadband>60</Deadband>
+      </Input>
+      <Output>
+        <ActionID>KB_Keystroke</ActionID>
+        <RepeatStyle>PressAndHold</RepeatStyle>
+        <Modifiers>
+          <Modifier>Windows</Modifier>
+        </Modifiers>
+        <KeyStroke>
+          <Key>51</Key>  <!-- Down Arrow HID keycode -->
+        </KeyStroke>
+      </Output>
+    </Axis>
+
+    <!-- MOVE TO ADJACENT MONITOR → Win+Shift+Arrow (left/right only) -->
+    <!-- Assign these to tilt (Rx) instead of push if you want separate gestures -->
+    <!-- Example: tilt puck left = Win+Shift+Left = move window to left monitor -->
+    <Axis>
+      <Enabled>true</Enabled>
+      <Input>
+        <ActionID>HIDMultiAxis_Rx</ActionID>
+        <Min>-512</Min>
+        <Max>-80</Max>
+        <Deadband>60</Deadband>
+      </Input>
+      <Output>
+        <ActionID>KB_Keystroke</ActionID>
+        <RepeatStyle>PressAndHold</RepeatStyle>
+        <Modifiers>
+          <Modifier>Windows</Modifier>
+          <Modifier>Shift</Modifier>
+        </Modifiers>
+        <KeyStroke>
+          <Key>50</Key>  <!-- Win+Shift+Left = move to left monitor -->
+        </KeyStroke>
+      </Output>
+    </Axis>
+
+    <Axis>
+      <Enabled>true</Enabled>
+      <Input>
+        <ActionID>HIDMultiAxis_Rx</ActionID>
+        <Min>80</Min>
+        <Max>511</Max>
+        <Deadband>60</Deadband>
+      </Input>
+      <Output>
+        <ActionID>KB_Keystroke</ActionID>
+        <RepeatStyle>PressAndHold</RepeatStyle>
+        <Modifiers>
+          <Modifier>Windows</Modifier>
+          <Modifier>Shift</Modifier>
+        </Modifiers>
+        <KeyStroke>
+          <Key>4F</Key>  <!-- Win+Shift+Right = move to right monitor -->
+        </KeyStroke>
+      </Output>
+    </Axis>
+
+  </Axes>
+
+</AppCfg>
